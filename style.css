@@ -1,0 +1,51 @@
+#a{
+    text-decoration-line: underline;
+}
+
+#b{
+    text-decoration-line: overline;
+}
+
+#c{
+    text-decoration: line-through;
+}
+
+#d{
+    text-decoration-line: overline;
+    text-decoration-color:brown ;
+}
+
+#e{
+    text-decoration-line:line-through ;
+    text-decoration-style:solid ;
+}
+
+#f{
+    text-decoration-line: underline;
+    text-decoration-style:double ;
+}
+
+#g{
+    text-decoration-line: overline;
+    text-decoration-style:dotted ;
+}
+
+#h{
+    text-decoration-line:line-through ;
+    text-decoration-style:dashed ;
+}
+
+#i{
+    text-decoration-line: underline;
+    text-decoration-thickness: auto;
+}
+
+#j{
+    text-decoration-line: overline;
+    text-decoration-thickness: from-font;
+}
+
+#k{
+    text-decoration-line: line-through;
+    text-decoration-thickness: 20%;
+}
